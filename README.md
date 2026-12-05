@@ -1,66 +1,61 @@
-<h1 align="center">Hi, I'm Mehmet TAN <sub><sup>aka B1-66ER</sup></sub> 👋</h1>
-<p align="center"><i>Engineer à la carte — pick your stack, I probably know a little of it.</i></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=200&section=header&text=Mehmet%20TAN&fontColor=00FF41&fontSize=64&fontAlignY=38&desc=aka%20B1-66ER&descAlignY=58&descSize=20" alt="Mehmet TAN aka B1-66ER">
 
 <p align="center">
-  <a href="https://www.mehmettan.dev"><img src="https://img.shields.io/badge/mehmettan.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/cemehmettan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:me@mehmettan.dev"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+whoami;Engineer+%C3%A0+la+carte;Distributed+backend+systems;IoT+pipelines+%26+infra" alt="Typing intro">
 </p>
 
----
+<p align="center">
+  <a href="https://www.mehmettan.dev"><img src="https://img.shields.io/badge/mehmettan.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=00FF41" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/cemehmettan"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn"></a>
+  <a href="mailto:me@mehmettan.dev"><img src="https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="E-mail"></a>
+</p>
 
-### 🧑‍💻 About me
+### `$ whoami`
 
 - 📍 Ankara, Türkiye
 - 💻 Computer engineer, building distributed backend systems, IoT pipelines and the infrastructure they run on
 - 🎓 B.Sc. Computer Engineering (Atılım) · MBA (Hacettepe)
 - 🌱 Currently learning: whatever the universe throws at me this week
 
-### 🛠️ Tech stack
+### `$ ls ~/stack`
 
 **Languages & frameworks**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,go,java,spring,c,cpp&theme=dark" alt="TypeScript, Node.js, NestJS, Go, Java, Spring Boot, C, C++">
 
 **Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![CockroachDB](https://img.shields.io/badge/CockroachDB-6933FF?style=flat&logo=cockroachlabs&logoColor=white)
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis">
+<br>
+![CockroachDB](https://img.shields.io/badge/CockroachDB-000000?style=flat-square&logo=cockroachlabs&logoColor=00FF41)
 
 **Messaging & IoT**
 
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![EMQX](https://img.shields.io/badge/EMQX-5C4EE5?style=flat)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat&logo=google&logoColor=white)
+<img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" alt="RabbitMQ, Kafka">
+<br>
+![EMQX](https://img.shields.io/badge/EMQX-000000?style=flat-square)
+![MQTT](https://img.shields.io/badge/MQTT-000000?style=flat-square&logo=mqtt&logoColor=00FF41)
+![gRPC](https://img.shields.io/badge/gRPC-000000?style=flat-square&logo=google&logoColor=00FF41)
 
-**DevOps & infrastructure**
+**DevOps, infrastructure & observability**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat&logo=k3s&logoColor=black)
-![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat&logo=traefikproxy&logoColor=white)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat&logo=nginx&logoColor=white)
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,grafana&theme=dark" alt="Docker, Kubernetes, NGINX, Grafana">
+<br>
+![k3s](https://img.shields.io/badge/k3s-000000?style=flat-square&logo=k3s&logoColor=00FF41)
+![Traefik](https://img.shields.io/badge/Traefik-000000?style=flat-square&logo=traefikproxy&logoColor=00FF41)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=00FF41)
 
-**Observability**
-
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white)
-
-### 📊 GitHub stats
+### `$ cat stats.log`
 
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=suggejimood&theme=default" alt="GitHub stats">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=suggejimood&theme=default" alt="Top languages by commit">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suggejimood&theme=chartreuse_dark" alt="Profile details">
 </p>
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=suggejimood&theme=chartreuse_dark" alt="GitHub stats">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=suggejimood&theme=chartreuse_dark" alt="Top languages by commit">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=suggejimood&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideNums=C9D1D9&currStreakNum=C9D1D9&sideLabels=8B949E&dates=8B949E&stroke=21262D&hide_border=true" alt="GitHub streak">
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=120&section=footer" alt="">
