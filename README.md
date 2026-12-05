@@ -26,24 +26,14 @@
 **Databases**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis">
-<br>
-<img src="https://img.shields.io/badge/CockroachDB-000000?style=flat-square&logo=cockroachlabs&logoColor=00FF41" alt="CockroachDB">
 
 **Messaging & IoT**
 
 <img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" alt="RabbitMQ, Kafka">
-<br>
-<img src="https://img.shields.io/badge/EMQX-000000?style=flat-square" alt="EMQX">
-<img src="https://img.shields.io/badge/MQTT-000000?style=flat-square&logo=mqtt&logoColor=00FF41" alt="MQTT">
-<img src="https://img.shields.io/badge/gRPC-000000?style=flat-square&logo=google&logoColor=00FF41" alt="gRPC">
 
 **DevOps, infrastructure & observability**
 
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,grafana&theme=dark" alt="Docker, Kubernetes, NGINX, Grafana">
-<br>
-<img src="https://img.shields.io/badge/k3s-000000?style=flat-square&logo=k3s&logoColor=00FF41" alt="k3s">
-<img src="https://img.shields.io/badge/Traefik-000000?style=flat-square&logo=traefikproxy&logoColor=00FF41" alt="Traefik">
-<img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=00FF41" alt="OpenTelemetry">
 
 ### `$ cat stats.log`
 
