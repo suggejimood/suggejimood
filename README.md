@@ -25,19 +25,19 @@ learning: whatever the universe throws at me this week
 
 ### `$ ls ~/stack`
 
-**Languages & frameworks**
+`languages/`
 
 <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,go,java,spring,c,cpp&theme=dark" alt="TypeScript, Node.js, NestJS, Go, Java, Spring Boot, C, C++">
 
-**Databases**
+`databases/`
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis">
 
-**Messaging & IoT**
+`messaging/`
 
 <img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" alt="RabbitMQ, Kafka">
 
-**DevOps, infrastructure & observability**
+`infra/`
 
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,grafana&theme=dark" alt="AWS, Docker, Kubernetes, NGINX, Grafana">
 
