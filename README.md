@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=200&section=header&text=Mehmet%20TAN&fontColor=00FF41&fontSize=64&fontAlignY=38&desc=aka%20B1-66ER&descAlignY=58&descSize=20" alt="Mehmet TAN aka B1-66ER">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+whoami;Engineer+%C3%A0+la+carte;Distributed+backend+systems;IoT+pipelines+%26+infra" alt="Typing intro">
+  <img src="assets/terminal.svg" alt="$ whoami — Mehmet TAN (aka B1-66ER), Engineer à la carte. Distributed backends · IoT pipelines · infrastructure">
 </p>
 
 <p align="center">
