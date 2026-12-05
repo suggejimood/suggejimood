@@ -11,6 +11,15 @@
     @keyframes show { to { opacity: 1; } }
     @keyframes type { to { transform: translateX(100%); } }
     @keyframes blink { 50% { opacity: 0; } }
+    /* type 15 chars, hold, delete 15 chars, pause, repeat */
+    .neo { animation: neo 6s 3.8s infinite; }
+    @keyframes neo {
+      0%   { transform: translateX(0);     animation-timing-function: steps(15, end); }
+      30%  { transform: translateX(144px); animation-timing-function: linear; }
+      65%  { transform: translateX(144px); animation-timing-function: steps(15, end); }
+      82%  { transform: translateX(0); }
+      100% { transform: translateX(0); }
+    }
   </style>
 
   <rect x="0.5" y="0.5" width="759" height="249" rx="10" fill="#0D1117" stroke="#30363D"/>
@@ -41,6 +50,11 @@
 
   <g class="l" style="animation-delay:3.5s">
     <text class="p" x="24" y="208">b1-66er@ankara:~$</text>
-    <rect class="cur" x="188" y="194" width="10" height="18" fill="#00FF41"/>
+    <!-- textLength pins the text to 144px (15 chars x 9.6px) so each step reveals exactly one char in any monospace font -->
+    <text class="p" x="188" y="208" textLength="144" lengthAdjust="spacing">Wake Up, Neo...</text>
+    <g class="neo">
+      <rect x="188" y="190" width="146" height="24" fill="#0D1117"/>
+      <rect class="cur" x="188" y="194" width="9.6" height="18" fill="#00FF41"/>
+    </g>
   </g>
 </svg>
