@@ -61,6 +61,6 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=suggejimood&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suggejimood&layout=compact&hide_border=true" alt="Top languages">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=suggejimood&theme=default" alt="GitHub stats">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=suggejimood&theme=default" alt="Top languages by commit">
 </p>
