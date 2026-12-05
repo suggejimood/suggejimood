@@ -47,4 +47,3 @@
   <img src="https://streak-stats.demolab.com?user=suggejimood&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideNums=C9D1D9&currStreakNum=C9D1D9&sideLabels=8B949E&dates=8B949E&stroke=21262D&hide_border=true" alt="GitHub streak">
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=120&section=footer" alt="">
