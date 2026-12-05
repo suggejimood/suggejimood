@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="$ whoami — Mehmet TAN (aka B1-66ER), Engineer à la carte. Distributed backends · IoT pipelines · infrastructure">
+  <img src="assets/terminal.svg" alt="$ whoami — Mehmet TAN (aka B1-66ER), Engineer à la carte. Backend systems · distributed architecture · IoT · cloud infrastructure">
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ name: Mehmet TAN
 alias: B1-66ER
 location: Ankara, Türkiye
 role: Computer Engineer
-focus: [distributed backends, IoT pipelines, infrastructure]
+focus: [backend systems, distributed architecture, IoT, cloud infrastructure]
 education:
   - B.Sc. Computer Engineering @ Atılım
   - MBA @ Hacettepe
