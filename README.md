@@ -27,7 +27,11 @@ learning: whatever the universe throws at me this week
 
 `languages/`
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,go,java,spring,c,cpp&theme=dark" alt="TypeScript, Node.js, NestJS, Go, Java, Spring Boot, C, C++">
+<img src="https://skillicons.dev/icons?i=ts,go,java,c,cpp&theme=dark" alt="TypeScript, Go, Java, C, C++">
+
+`frameworks/`
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,spring&theme=dark" alt="Node.js, NestJS, Spring Boot">
 
 `databases/`
 
