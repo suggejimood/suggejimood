@@ -51,7 +51,7 @@
   <g class="l" style="animation-delay:3.5s">
     <text class="p" x="24" y="208">b1-66er@ankara:~$</text>
     <!-- textLength pins the text to 144px (15 chars x 9.6px) so each step reveals exactly one char in any monospace font -->
-    <text class="p" x="188" y="208" textLength="144" lengthAdjust="spacing">Wake Up, Neo...</text>
+    <text class="c" x="188" y="208" textLength="144" lengthAdjust="spacing">Wake Up, Neo...</text>
     <g class="neo">
       <rect x="188" y="190" width="146" height="24" fill="#0D1117"/>
       <rect class="cur" x="188" y="194" width="9.6" height="18" fill="#00FF41"/>
