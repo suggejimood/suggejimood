@@ -27,7 +27,7 @@ learning: whatever the universe throws at me this week
 
 `languages/`
 
-<img src="https://skillicons.dev/icons?i=ts,go,java,c,cpp&theme=dark" alt="TypeScript, Go, Java, C, C++">
+<img src="https://skillicons.dev/icons?i=ts,python,go,java,c,cpp&theme=dark" alt="TypeScript, Python, Go, Java, C, C++">
 
 `frameworks/`
 
