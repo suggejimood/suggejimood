@@ -33,7 +33,7 @@
 
 **DevOps, infrastructure & observability**
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,grafana&theme=dark" alt="Docker, Kubernetes, NGINX, Grafana">
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,grafana&theme=dark" alt="AWS, Docker, Kubernetes, NGINX, Grafana">
 
 ### `$ cat stats.log`
 
