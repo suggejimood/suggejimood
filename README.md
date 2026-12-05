@@ -9,12 +9,19 @@
   <a href="mailto:me@mehmettan.dev"><img src="https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="E-mail"></a>
 </p>
 
-### `$ whoami`
+### `$ cat about.yml`
 
-- 📍 Ankara, Türkiye
-- 💻 Computer engineer, building distributed backend systems, IoT pipelines and the infrastructure they run on
-- 🎓 B.Sc. Computer Engineering (Atılım) · MBA (Hacettepe)
-- 🌱 Currently learning: whatever the universe throws at me this week
+```yaml
+name: Mehmet TAN
+alias: B1-66ER
+location: Ankara, Türkiye
+role: Computer Engineer
+focus: [distributed backends, IoT pipelines, infrastructure]
+education:
+  - B.Sc. Computer Engineering @ Atılım
+  - MBA @ Hacettepe
+learning: whatever the universe throws at me this week
+```
 
 ### `$ ls ~/stack`
 
