@@ -4,9 +4,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mehmettan.dev"><img src="https://img.shields.io/badge/mehmettan.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=00FF41" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/cemehmettan"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn"></a>
-  <a href="mailto:me@mehmettan.dev"><img src="https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="E-mail"></a>
+  <a href="https://www.mehmettan.dev"><img src="assets/btn-web.svg" alt="$ open mehmettan.dev"></a>
+  <a href="https://www.linkedin.com/in/cemehmettan"><img src="assets/btn-linkedin.svg" alt="$ open linkedin"></a>
+  <a href="mailto:me@mehmettan.dev"><img src="assets/btn-mail.svg" alt="$ mail me@mehmettan.dev"></a>
 </p>
 
 ### `$ cat about.yml`

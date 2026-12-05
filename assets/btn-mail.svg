@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="36" viewBox="0 0 226 36">
+  <rect x="0.5" y="0.5" width="225" height="35" rx="6" fill="#0D1117" stroke="#00FF41"/>
+  <!-- textLength pins the width so the text fits the box in any monospace font -->
+  <text x="16" y="23" textLength="193.2" lengthAdjust="spacing" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14"><tspan fill="#00FF41" font-weight="bold">$</tspan><tspan fill="#C9D1D9"> mail me@mehmettan.dev</tspan></text>
+</svg>
